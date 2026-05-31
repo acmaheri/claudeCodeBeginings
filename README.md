@@ -1,5 +1,7 @@
 # claudeCodeBeginings
 
+[![CI](https://github.com/acmaheri/claudeCodeBeginings/actions/workflows/ci.yml/badge.svg)](https://github.com/acmaheri/claudeCodeBeginings/actions/workflows/ci.yml)
+
 A Hello World program in C++ with a zero-dependency unit test suite, created as part of learning Claude Code.
 
 ## Files
