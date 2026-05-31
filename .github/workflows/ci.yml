@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: g++ -std=c++11 hello_world.cpp -o hello_world
+
+      - name: Run
+        run: ./hello_world
+
+      - name: Build tests
+        run: g++ -std=c++11 -DTESTING hello_world_test.cpp hello_world.cpp -o hello_world_test
+
+      - name: Run tests
+        run: ./hello_world_test
